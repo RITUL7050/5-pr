@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myntra_bag</title>
+    <style>
+        .add_to_bag{
+            background-color: rgb(120, 200, 30);
+            border-radius: 10px;
+            padding: 4px 15px;
+
+        }
+        .move{
+            border-radius:  2px solid black;
+            border-radius: 8px;
+            padding: 8px 40px;
+            text-transform: uppercase;
+            
+        }
+        .add{
+            background-color:rgb(120, 200, 39);
+            border-radius: 10px;
+            padding: 4px 15px;
+
+            }
+        
+    </style>
+</head>
+<body>
+    
+        <button class="add_to_bag">Add to Bag</button>
+        <button class="move">MOVE TO WishList</button>
+        <button class="add">Add 1+1 sale item</button>
+        <br>
+        
+        <h1 id="cart-summary"</h1>
+        <script>
+            let cartquantity = 4;
+            document.querySelector('#cart-summary').
+            innerText =`Your Bag has ${cartquntity} items`;
+
+        </script>
+    
+    
+</body>
+</html>
